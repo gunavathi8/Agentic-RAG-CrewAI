@@ -1,0 +1,14 @@
+crewai
+crewai_tools
+python-dotenv
+beautifulsoup4
+pyyaml
+markitdown 
+fastembed
+groq
+streamlit
+pypdf2
+chromadb
+pypdf
+-e .
+
